@@ -1,6 +1,6 @@
 import { fallbackMessages } from './fallbackMessages'
 
-const API_KEY = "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" // Replace with your actual Groq API key
+const API_KEY = "" // Replace with your actual Groq API key
 
 export async function getAiMessage(prompt) {
   try {
